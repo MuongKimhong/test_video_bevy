@@ -1,0 +1,9 @@
+[package]
+name = "test_ffmpeg"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.16.1", features = ["png", "jpeg", "webp", "std"] }
+async-channel = "2.5.0"
+image = "0.25.6"
